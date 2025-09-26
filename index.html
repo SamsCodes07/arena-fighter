@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2D Arena Fighter</title>
+  <style>
+    body { margin: 0; background: #181818; color: #fff; font-family: Arial, sans-serif; }
+    #gameCanvas { display: block; margin: 0 auto; background: #222; border: 2px solid #444; }
+    #ui { position: absolute; top: 20px; left: 50%; transform: translateX(-50%); z-index: 10; text-align: center; }
+    .health-bar { width: 200px; height: 20px; background: #333; border: 2px solid #fff; margin: 5px 10px; display: inline-block; }
+    .health-fill { height: 100%; background: linear-gradient(90deg,#ff4444,#ff8888); }
+    .energy-bar { width: 200px; height: 20px; background: #333; border: 2px solid #fff; margin: 5px 10px; display: inline-block; }
+    .energy-fill { height: 100%; background: linear-gradient(90deg,#4444ff,#8888ff); }
+    #controls { position: absolute; bottom: 20px; left: 50%; transform: translateX(-50%); color: #fff; font-size:14px; }
+  </style>
+</head>
+<body>
+  <div id="ui">
+    <div id="p1-health" class="health-bar"><div class="health-fill" style="width:100%"></div></div>
+    <div id="p2-health" class="health-bar"><div class="health-fill" style="width:100%"></div></div>
+    <div id="p1-energy" class="energy-bar"><div class="energy-fill" style="width:100%"></div></div>
+    <div id="p2-energy" class="energy-bar"><div class="energy-fill" style="width:100%"></div></div>
+  </div>
+  <canvas id="gameCanvas" width="960" height="540"></canvas>
+  <div id="controls">Player 1: WASD + F (Attack) + G (Special) | Player 2: Arrow Keys + L (Attack) + K (Special)</div>
+  <script src="game.js"></script>
+</body>
+</html>
